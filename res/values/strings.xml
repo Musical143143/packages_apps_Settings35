@@ -14963,4 +14963,18 @@
     <string name="charging_ring_animation_title">Charging ring animation</string>
     <!-- Summary of the charging ring animation switch. When off, the original ripple is shown. [CHAR LIMIT=NONE] -->
     <string name="charging_ring_animation_summary">Show the glowing ring when charging</string>
+    <!-- Title of the list that picks the charging animation style. [CHAR LIMIT=40] -->
+    <string name="charging_animation_style_title">Charging animation style</string>
+    <!-- Charging animation style name: the ring style. [CHAR LIMIT=20] -->
+    <string name="charging_animation_style_origin">Origin</string>
+    <!-- Charging animation style name: the circle ripple. [CHAR LIMIT=20] -->
+    <string name="charging_animation_style_tide">Tide</string>
+    <!-- Charging animation style name: the orange oval. [CHAR LIMIT=20] -->
+    <string name="charging_animation_style_energy">Energy</string>
+    <!-- Charging animation style name: the thin blue ring. [CHAR LIMIT=20] -->
+    <string name="charging_animation_style_feathers">Feathers</string>
+    <!-- Charging animation style name: the white pill. [CHAR LIMIT=20] -->
+    <string name="charging_animation_style_lightcloud">Lightcloud</string>
+    <!-- Charging animation style name: no charging animation. [CHAR LIMIT=20] -->
+    <string name="charging_animation_style_none">None</string>
 </resources>
