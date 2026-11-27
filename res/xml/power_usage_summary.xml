@@ -67,6 +67,12 @@
             settings:controller="com.android.settings.fuelgauge.batterytip.BatteryManagerPreferenceController"
             settings:keywords="@string/keywords_battery_adaptive_preferences" />
 
+        <SwitchPreferenceCompat
+            android:key="charging_ring_animation"
+            android:title="@string/charging_ring_animation_title"
+            android:summary="@string/charging_ring_animation_summary"
+            settings:controller="com.android.settings.fuelgauge.ChargingRingAnimationPreferenceController" />
+
         <Preference
             android:key="idle_manager"
             android:title="@string/idle_manager_title"
